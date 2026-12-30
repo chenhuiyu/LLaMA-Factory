@@ -1,3 +1,7 @@
+> **LLaMA Factory · Dataset integration in this checkout**
+> Trace a training example through [dataset options](src/llamafactory/hparams/data_args.py), [record alignment](src/llamafactory/data/aligner.py) and [conversation templates](src/llamafactory/data/template.py). Inspect the role order and label mask on a short conversation before starting a full run.
+> [Installation](#installation) · [Data preparation](#data-preparation) · [Upstream LLaMA Factory](https://github.com/hiyouga/LLaMA-Factory)
+
 ![# LLaMA Factory](assets/logo.png)
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=social)](https://github.com/hiyouga/LLaMA-Factory/stargazers)
