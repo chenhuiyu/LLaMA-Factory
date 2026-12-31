@@ -1,4 +1,7 @@
-> **LLaMA Factory · Dataset integration in this checkout**
+> **LLaMA Factory · Trace a training example**
+>
+> Try a two-turn conversation in which the user corrects a color from red to blue. After alignment, check both user messages still appear in order. After formatting, decode the tokens selected for supervision and compare them with the intended assistant turns. Repeat near the cutoff length to spot a truncated target.
+>
 > Trace a training example through [dataset options](src/llamafactory/hparams/data_args.py), [record alignment](src/llamafactory/data/aligner.py) and [conversation templates](src/llamafactory/data/template.py). Inspect the role order and label mask on a short conversation before starting a full run.
 > [Installation](#installation) · [Data preparation](#data-preparation) · [Upstream LLaMA Factory](https://github.com/hiyouga/LLaMA-Factory)
 
